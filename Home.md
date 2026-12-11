@@ -11,7 +11,7 @@ gemini
 list my Google Ads accounts
 ```
 
-That's it — zero Cloud Console setup, no client IDs, no refresh tokens. Sessions are stored in your OS keychain.
+That's it — zero Cloud Console setup, no client IDs, nothing to paste. Your session ID is stored in your OS keychain. Remote tools fetch that session's Google tokens from ahmeego.com while they run and hold them in memory; the tokens are not saved on your computer. Prefer to keep everything local? Use your own API credentials (Method 1 in the README) and leave `GADS_SITE_URL` unset.
 
 ## Slash Commands
 
@@ -43,4 +43,4 @@ This fixes ~80% of "0 accounts available" / "session expired" reports.
 
 - [gemini-cli-googleadsagent](https://github.com/itallstartedwithaidea/gemini-cli-googleadsagent) — Gemini CLI commands & agent skills
 - [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp) — Python MCP server (29 tools)
-- [googleadsagent.ai](https://googleadsagent.ai) — the backend powering remote account access
+- [ahmeego.com](https://www.ahmeego.com) — the backend powering remote account access
